@@ -1,0 +1,291 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #1f2937;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+section {
+  width: min(420px, 95vw);
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.75rem 1.5rem 1.9rem;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.16);
+  text-align: center;
+  position: relative;
+  overflow: visible;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.3rem;
+}
+
+.team-header {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.team-name {
+  transition: text-decoration-color 0.15s ease;
+  text-decoration-thickness: 2px;
+  cursor: pointer;
+}
+
+section:hover .team-name {
+  text-decoration: underline;
+  text-decoration-color: #9ca3af;
+}
+
+.icon-button {
+  padding: 0.2rem 0.45rem;
+  margin: 0;
+  background: #e5e7eb;
+  color: #4b5563;
+  box-shadow: none;
+  transform: none;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-button:active {
+  transform: none;
+}
+
+.icon-pencil {
+  width: 1rem;
+  height: 0.9rem;
+  transform: scaleX(1.1);
+}
+
+.team-header .icon-button {
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+section:hover .team-header .icon-button {
+  opacity: 1;
+}
+
+p {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+
+span {
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+
+/* Team A: Hello Kitty maximalist pink */
+#team-a {
+  border: 4px solid #f472b6;
+  background: radial-gradient(circle at top left, #ffe4f5 0, #fdf2ff 40%, #ffe4f5 70%, #ffffff 100%);
+  box-shadow:
+    0 0 0 3px #f9a8d4 inset,
+    0 14px 30px rgba(244, 114, 182, 0.5);
+}
+
+#team-a::before,
+#team-a::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: 3;
+  filter: drop-shadow(0 6px 10px rgba(244, 114, 182, 0.55));
+}
+
+/* Top-left sticker cluster */
+#team-a::before {
+  content: "💖💗✨";
+  top: -26px;
+  left: -18px;
+  transform: rotate(-12deg);
+  font-size: 2.1rem;
+}
+
+/* Bottom-right sticker cluster */
+#team-a::after {
+  content: "🎀✨💕";
+  bottom: -24px;
+  right: -16px;
+  transform: rotate(10deg);
+  font-size: 2.2rem;
+}
+
+#team-a .team-header::before,
+#team-a .team-header::after {
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  filter: drop-shadow(0 5px 9px rgba(244, 114, 182, 0.6));
+}
+
+#team-a .team-header::before {
+  content: "💘";
+  left: -26px;
+  top: -18px;
+  font-size: 2rem;
+  transform: rotate(-8deg);
+}
+
+#team-a .team-header::after {
+  content: "🐱";
+  right: -26px;
+  top: -22px;
+  font-size: 2.2rem;
+  transform: rotate(6deg);
+}
+
+/* Extra floating stickers around score area */
+#team-a p::before,
+#team-a p::after {
+  position: relative;
+  z-index: 2;
+}
+
+#team-a p::before {
+  content: "✨";
+  margin-right: 0.3rem;
+}
+
+#team-a p::after {
+  content: "✨";
+  margin-left: 0.3rem;
+}
+
+#team-a::marker {
+  content: "";
+}
+
+#team-a button:not(.icon-button) {
+  background: linear-gradient(135deg, #fb7185, #ec4899);
+}
+
+#team-a button:not(.icon-button):hover {
+  background: linear-gradient(135deg, #ec4899, #db2777);
+}
+
+/* Team B: Marvel superheroes blue/red */
+#team-b {
+  border: 4px solid #3b82f6;
+  background: radial-gradient(circle at top right, #dbeafe 0, #eff6ff 35%, #fee2e2 75%, #ffffff 100%);
+  box-shadow:
+    0 0 0 3px #f97373 inset,
+    0 14px 30px rgba(59, 130, 246, 0.55);
+}
+
+/* Corner superhero sticker clusters (over the border, like Team A) */
+#team-b::before,
+#team-b::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: 3;
+  filter: drop-shadow(0 6px 10px rgba(15, 23, 42, 0.6));
+}
+
+/* Top-left cluster: star + shield */
+#team-b::before {
+  content: "⭐🛡️";
+  top: -26px;
+  left: -18px;
+  font-size: 2.1rem;
+  transform: rotate(-12deg);
+}
+
+/* Bottom-right cluster: hero + spider */
+#team-b::after {
+  content: "🦸🕷️";
+  bottom: -24px;
+  right: -16px;
+  font-size: 2.2rem;
+  transform: rotate(10deg);
+}
+
+#team-b .team-header {
+  position: relative;
+  z-index: 1;
+}
+
+#team-b p,
+#team-b button {
+  position: relative;
+  z-index: 1;
+}
+
+#team-b p::before,
+#team-b p::after {
+  position: relative;
+  z-index: 2;
+}
+
+#team-b p::before {
+  content: "💥";
+  margin-right: 0.3rem;
+}
+
+#team-b p::after {
+  content: "⚡";
+  margin-left: 0.3rem;
+}
+
+/* 💥 and ⚡ near the score stay as-is; no extra header stickers needed */
+
+#team-b button:not(.icon-button) {
+  background: linear-gradient(135deg, #1d4ed8, #b91c1c);
+}
+
+#team-b button:not(.icon-button):hover {
+  background: linear-gradient(135deg, #1e40af, #b91c1c);
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 0.9rem;
+  margin: 0 0.35rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: #2563eb;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px) scale(1.03);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Override hover for the subtle icon-only edit button */
+.icon-button:hover {
+  background: #e5e7eb;
+  transform: scale(1.05);
+  box-shadow: 0 0 0 1px rgba(75, 85, 99, 0.12), 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+  transform: translateY(1px);
+}

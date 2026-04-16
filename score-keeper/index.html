@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Score Keeper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Score Keeper</h1>
+
+  <section id="team-a">
+    <h2 class="team-header">
+      <span id="team-a-name" class="team-name" onclick="startEditingTeamName('a')">The Coockaboos</span>
+      <button
+        type="button"
+        class="icon-button"
+        aria-label="Edit team A name"
+        onclick="startEditingTeamName('a')"
+      >
+        <svg class="icon-pencil" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M3 17.25V21h3.75L17.81 9.94 14.06 6.19 3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0L15 3.25 18.75 7l1.96-.96z"
+            fill="currentColor"
+          />
+        </svg>
+      </button>
+    </h2>
+    <p>Score: <span id="score-a">0</span></p>
+    <button type="button" onclick="incrementTeamA()">+1</button>
+    <button type="button" onclick="decrementTeamA()">-1</button>
+  </section>
+
+  <section id="team-b">
+    <h2 class="team-header">
+      <span id="team-b-name" class="team-name" onclick="startEditingTeamName('b')">The Commanders</span>
+      <button
+        type="button"
+        class="icon-button"
+        aria-label="Edit team B name"
+        onclick="startEditingTeamName('b')"
+      >
+        <svg class="icon-pencil" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M3 17.25V21h3.75L17.81 9.94 14.06 6.19 3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0L15 3.25 18.75 7l1.96-.96z"
+            fill="currentColor"
+          />
+        </svg>
+      </button>
+    </h2>
+    <p>Score: <span id="score-b">0</span></p>
+    <button type="button" onclick="incrementTeamB()">+1</button>
+    <button type="button" onclick="decrementTeamB()">-1</button>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
